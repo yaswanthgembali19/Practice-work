@@ -1,0 +1,12 @@
+.card {
+  padding: 8px;
+  border: 2px solid #cbd5e1;
+}
+
+.card:has(img) {
+  border: 2px solid green;
+}
+
+form:has(input:invalid) {
+  background-color: #fff0f0;
+}
