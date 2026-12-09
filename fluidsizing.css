@@ -1,0 +1,8 @@
+h1 {
+  font-size: clamp(24px, 5vw, 48px);
+}
+
+.container {
+  width: min(90%, 1200px);
+  margin: auto;
+}
