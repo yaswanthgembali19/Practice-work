@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+  }
+}

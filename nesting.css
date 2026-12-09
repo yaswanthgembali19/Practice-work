@@ -1,0 +1,11 @@
+.card {
+  padding: 20px;
+
+  h2 {
+    color: blue;
+  }
+
+  p {
+    color: gray;
+  }
+}
