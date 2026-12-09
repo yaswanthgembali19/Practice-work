@@ -1,0 +1,19 @@
+ /* Descendant: all p inside div */
+div p {
+  color: blue;
+}
+
+/* Child: direct p children of div */
+div > p {
+  color: red;
+}
+
+/* Adjacent sibling: first p immediately after h2 */
+h2 + p {
+  color: green;
+}
+
+/* General sibling: all p after h2 */
+h2 ~ p {
+  background-color: lightyellow;
+}
