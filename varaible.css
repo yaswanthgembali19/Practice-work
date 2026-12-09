@@ -1,0 +1,12 @@
+:root {
+  --primary: #2563eb;
+  --spacing: 20px;
+  --radius: 10px;
+}
+
+.card {
+  background-color: var(--primary);
+  padding: var(--spacing);
+  border-radius: var(--radius);
+  color: white;
+}
