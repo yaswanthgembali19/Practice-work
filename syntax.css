@@ -1,0 +1,18 @@
+ h1 {
+  color: blue;
+  font-size: 30px;
+  text-align: center;
+}
+[cite]
+
+---
+
+CSS Selector Strings
+
+**Basic Selectors**[cite]
+.html
+{<h1 id="heading">Heading with an ID</h1>
+<p>A paragraph (element selector)</p>
+<div class="box">A box (class selector)</div>
+<h2>A second-level heading (group selector)</h2>
+}

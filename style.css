@@ -1,0 +1,15 @@
+.card {
+  font-size: 20px;
+  padding: 10px;
+  background-color: #dbeafe;
+}
+
+.card-container {
+  container-type: inline-size;
+}
+
+@container (max-width: 400px) {
+  .card {
+    font-size: 14px;
+  }
+}
