@@ -1,0 +1,11 @@
+  input[type="text"] {
+  border: 1px solid blue;
+}
+
+a[target="_blank"] {
+  color: red;
+}
+
+input[required] {
+  background-color: lightyellow;
+}
