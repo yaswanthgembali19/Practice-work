@@ -1,0 +1,86 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Responsive Web Design</title>
+    <style>
+        body {
+            font-family: arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f2f4f8;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            min-width: 280px;
+            margin: auto;
+            background-color: white;
+            padding: 2rem;
+        }
+        .box {
+            width: 80%;
+            height: 20vh;
+            padding: 2em;
+            margin: 2rem auto;
+            background-color: lightblue;
+            font-size: 2vw;
+        }
+        .heading {
+            font-size: clamp(20px, 4vw, 40px);
+        }
+        .content {
+            width: min(100%, 700px);
+            padding: max(10px, 2%);
+            margin: auto;
+            background-color: lightyellow;
+        }
+        .card {
+        width: calc(100% - 40px);
+        margin: 20px auto;
+        padding: 40px;
+        background-color: lightgreen;
+        }
+        p {
+            font-size: 1rem;
+            font-family: Arial, sans-serif;
+            font-weight: 400;
+            line-height: 1.6;
+            letter-spacing: 1px;
+            text-align: justify;
+        }
+        @media(max-width:600px) {
+            .box {
+                font-size: 5vm;
+            }
+            .container {
+                width: 95%;
+            }
+        }
+    
+</style>
+</head>
+<body>
+    <div class="container">
+      <h1 class="heading">Responsive web design</h1>
+        <div class="box">
+            Responsive Units Example
+            </div>
+
+            <div class="content">
+                <h2>Fluid Sizing</h2>
+                <p>
+                    This content adjusts its size based ont he available screen width
+                </p>
+           </div>
+
+           <div class="card">
+            <h2>Responsive Card</h2>
+            <p>
+                This card uses CSS responsive sizing and typography properties
+            </p>
+           </div>
+        </div>
+
+</body>
+</html>
