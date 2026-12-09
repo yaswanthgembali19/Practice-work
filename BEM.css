@@ -1,0 +1,21 @@
+.card {
+  padding: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  width: 240px;
+}
+
+.card__title {
+  margin: 0 0 12px;
+}
+
+.card__button {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 6px;
+}
+
+.card__button--primary {
+  background-color: #2563eb;
+  color: white;
+}
